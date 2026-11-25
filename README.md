@@ -2,7 +2,7 @@
 
 ### Senior Network Engineer & Architect · DevNet · Cybersecurity · Observability
 
-**CCIE 2x · Cisco DEVASC / DevNet · Palo Alto PCNSE · Zabbix ZCP**  
+**CCIE 2x · Cisco DevNet Professional · Palo Alto PCNSE · Zabbix ZCP**  
 Based in Switzerland
 
 [Engineering portfolio](https://reginetwork.net/portfolio-projects.html) · [LinkedIn](https://www.linkedin.com/in/regiit/) · [All project case studies](https://github.com/rootregi/ProjetosDevNet) · [Credentials & education](https://github.com/rootregi/Official-certificates)
