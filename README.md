@@ -27,21 +27,15 @@ Data Base <br>
 <img align="center" alt="VM-Ware" src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white" />
 <img align="center" alt="VM-Ware" src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" /> <br>
 
-## My projects completed in 2023 <br>
-- [Pro-Active Monitoring with Zabbix and Telegram](https://reginetwork.notion.site/Project-SNMP-Monitoring-Zabbix-ABB-Italy-adce033e8c554b14baf81fb3e48293fb?pvs=4)
-- [Automation for layer2 web-api ansible and python3 vlan configuration](https://reginetwork.notion.site/Automation-for-layer2-vlan-configuration-3b44f6d32a28412aa3e913eb935bf022?pvs=4)
-- [Simulated TDA for implementing BGP VPNv4](https://reginetwork.notion.site/Simulated-TDA-for-implementing-BGP-VPNv4-82fbd380471e47ea8b54559aefed1d75?pvs=4)
-
-## My Certified courses in 2024 <br>
-- [f5 Big-IP Exam:302](https://www.notion.so/reginetwork/Load-Balance-F5-Exam-302-Big-IP-3a8d431667c84d41beb4d22d939b23cd?pvs=4)
-- [Cisco ACI 300-620](https://www.notion.so/reginetwork/Application-Center-Infrastructure-ACI-7356a6b44cbe460f8c18ad369d433991?pvs=4)
+## My projects <br>
+- [Portifolio](https://reginetwork.net/portfolio-projects.html)
 
 &nbsp;
 &nbsp;
 ## Contacts:
 <div> 
 </a>
-<a href = "mailto:rege.uk@gmail.com"> <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
+<a href = "mailto:admin@rootregi.net"> <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
 <a href="https://www.linkedin.com/in/regiit/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"  target="_blank"></a> 
  
   
